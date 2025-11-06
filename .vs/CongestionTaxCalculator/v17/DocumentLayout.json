@@ -1,0 +1,221 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|h:\\miniapps\\congestiontaxcalculator\\congestiontaxcalculator\\services\\taxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|solutionrelative:services\\taxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|h:\\miniapps\\congestiontaxcalculator\\congestiontaxcalculator\\services\\eftaxruleprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|solutionrelative:services\\eftaxruleprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|h:\\miniapps\\congestiontaxcalculator\\congestiontaxcalculator\\services\\itaxruleprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|solutionrelative:services\\itaxruleprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|h:\\miniapps\\congestiontaxcalculator\\congestiontaxcalculator\\services\\dateutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|solutionrelative:services\\dateutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|h:\\miniapps\\congestiontaxcalculator\\congestiontaxcalculator\\models\\vehicletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|solutionrelative:models\\vehicletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|h:\\miniapps\\congestiontaxcalculator\\congestiontaxcalculator\\models\\taxrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|solutionrelative:models\\taxrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|h:\\miniapps\\congestiontaxcalculator\\congestiontaxcalculator\\models\\cityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|solutionrelative:models\\cityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|h:\\miniapps\\congestiontaxcalculator\\congestiontaxcalculator\\data\\taxdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|solutionrelative:data\\taxdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|h:\\miniapps\\congestiontaxcalculator\\congestiontaxcalculator\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C14B1CA-1603-5455-CCE2-C562F9CEA2A1}|CongestionTaxCalculator.csproj|solutionrelative:data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 326,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ebac7c74-3b95-5b1e-b483-338a08cbadf2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{99b8fa2f-ab90-4f57-9c32-949f146f1914}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:19:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:20:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:21:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:22:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:23:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:24:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaxCalculator.cs",
+              "DocumentMoniker": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Services\\TaxCalculator.cs",
+              "RelativeDocumentMoniker": "Services\\TaxCalculator.cs",
+              "ToolTip": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Services\\TaxCalculator.cs",
+              "RelativeToolTip": "Services\\TaxCalculator.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:01:32.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ITaxRuleProvider.cs",
+              "DocumentMoniker": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Services\\ITaxRuleProvider.cs",
+              "RelativeDocumentMoniker": "Services\\ITaxRuleProvider.cs",
+              "ToolTip": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Services\\ITaxRuleProvider.cs",
+              "RelativeToolTip": "Services\\ITaxRuleProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:00:42.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EfTaxRuleProvider.cs",
+              "DocumentMoniker": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Services\\EfTaxRuleProvider.cs",
+              "RelativeDocumentMoniker": "Services\\EfTaxRuleProvider.cs",
+              "ToolTip": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Services\\EfTaxRuleProvider.cs",
+              "RelativeToolTip": "Services\\EfTaxRuleProvider.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:00:31.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DateUtils.cs",
+              "DocumentMoniker": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Services\\DateUtils.cs",
+              "RelativeDocumentMoniker": "Services\\DateUtils.cs",
+              "ToolTip": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Services\\DateUtils.cs",
+              "RelativeToolTip": "Services\\DateUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:00:03.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VehicleType.cs",
+              "DocumentMoniker": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Models\\VehicleType.cs",
+              "RelativeDocumentMoniker": "Models\\VehicleType.cs",
+              "ToolTip": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Models\\VehicleType.cs",
+              "RelativeToolTip": "Models\\VehicleType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:59:51.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaxRule.cs",
+              "DocumentMoniker": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Models\\TaxRule.cs",
+              "RelativeDocumentMoniker": "Models\\TaxRule.cs",
+              "ToolTip": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Models\\TaxRule.cs",
+              "RelativeToolTip": "Models\\TaxRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:59:44.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CityConfig.cs",
+              "DocumentMoniker": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Models\\CityConfig.cs",
+              "RelativeDocumentMoniker": "Models\\CityConfig.cs",
+              "ToolTip": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Models\\CityConfig.cs",
+              "RelativeToolTip": "Models\\CityConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:59:35.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaxDbContext.cs",
+              "DocumentMoniker": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Data\\TaxDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\TaxDbContext.cs",
+              "ToolTip": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Data\\TaxDbContext.cs",
+              "RelativeToolTip": "Data\\TaxDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:59:29.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "Data\\SeedData.cs",
+              "ToolTip": "H:\\MiniApps\\CongestionTaxCalculator\\CongestionTaxCalculator\\Data\\SeedData.cs",
+              "RelativeToolTip": "Data\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:57:28.995Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
